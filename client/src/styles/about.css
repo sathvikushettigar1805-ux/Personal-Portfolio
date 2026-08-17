@@ -1,0 +1,14 @@
+.about-content {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.about-content p {
+  margin-bottom: var(--space-sm);
+  color: var(--color-text);
+  font-size: 1rem;
+}
+
+.about-content p:last-child {
+  margin-bottom: 0;
+}
